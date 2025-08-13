@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "CIS261 Course Project phase1 & 2", "CIS261 Course Project phase1 & 2.pyproj", "{68E369AE-1360-40C8-8CA3-255BAEDC7DC6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{68E369AE-1360-40C8-8CA3-255BAEDC7DC6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68E369AE-1360-40C8-8CA3-255BAEDC7DC6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {572D8BB2-B619-4B28-8071-F635227D53E9}
+	EndGlobalSection
+EndGlobal
